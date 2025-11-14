@@ -1,0 +1,55 @@
+
+@use '../../../Styles/variables.scss' as *;
+
+.statsCard {
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+
+  .content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+  }
+
+  .value {
+    margin: 0 !important;
+    font-size: 24px;
+    color: $text-color;
+  }
+  
+  .unit {
+    margin-left: 4px;
+    font-size: 16px;
+    color: #999;
+  }
+
+  .positive {
+    color: #52c41a; 
+    font-weight: 500;
+  }
+
+  .negative {
+    color: #f5222d;
+    font-weight: 500;
+  }
+
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  .title {
+    color: #999;
+  }
+  
+  .mediaIcon {
+      font-size: 32px; 
+      color: $primary-color;
+  }
+  
+  .lottiePlaceholder {
+      font-size: 40px;
+  }
+}

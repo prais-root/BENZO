@@ -1,0 +1,19 @@
+@use '../../../Styles/variables.scss' as *;
+
+.sidebar {
+  background-color: $card-background !important;
+  border-right: 1px solid $border-color;
+  
+  .logo {
+    height: 32px;
+    margin: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+  }
+
+  .menu {
+    border-right: none;
+  }
+}

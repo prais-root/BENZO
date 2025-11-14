@@ -1,0 +1,31 @@
+@use '../../../Styles/variables.scss' as *;
+
+.header {
+  padding: 0 24px;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f0f0f0;
+
+  .searchBar {
+    width: 400px;
+  }
+
+  .icons {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .iconButton {
+    font-size: 20px;
+    cursor: pointer;
+    color: #333;
+    transition: color 0.3s;
+
+    &:hover {
+      color: #1890ff;
+    }
+  }
+}
